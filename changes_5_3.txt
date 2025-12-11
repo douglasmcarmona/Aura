@@ -1,0 +1,14 @@
+changes for 5.3 (Load menu)
+1) click new game button
+- Error: Accessed none trying to read property BP_LoadSlotViewModel
+- Cause: unable to successfully set the view model for the widget manually
+- Solution: Add at least 1 field notify in the ViewModel C++ class (ex: LoadSlotName)
+-- Get LoadSlotName property, put it in the private section and give the same specifiers as the other properties
+-- Add a dummy text widget on the load screen widgets so that it can bind to the view model
+- 5.3 note: Field notifies must be private variables with getters and setters to access them properly
+
+2) Click select slot on a TakenSlot / Press play on MainMenu screen / Delete button pressed / Play button pressed
+- Error: Accessed none trying to read property BP_LoadScreenViewModel
+- Cause: BP_LoadScreenViewModel is null
+- Solution: Change the direct access of the variable to the return of the find function / create at least one binding to the view model
+- 5.3 Note: add a least one field notify to bind to the view model so that the view model object reference can become valid

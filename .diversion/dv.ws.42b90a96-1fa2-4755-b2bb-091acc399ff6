@@ -1,0 +1,14 @@
+{
+  "WorkspaceID": "dv.ws.42b90a96-1fa2-4755-b2bb-091acc399ff6",
+  "RepoID": "dv.repo.c616239b-6341-4872-baaa-f2e2487af55f",
+  "Path": "A:\\Desenvolvimento\\Jogos\\Aura",
+  "AccountID": "Google_116467185677383507036",
+  "BranchID": "dv.branch.1",
+  "BranchName": "main",
+  "CommitID": "dv.commit.1",
+  "Paused": false,
+  "ShouldDownload": true,
+  "RepoName": "Aura",
+  "ReadOnly": false,
+  "DigestMethod": "sha1"
+}
